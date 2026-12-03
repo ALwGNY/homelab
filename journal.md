@@ -1,1 +1,2 @@
 - 02/12 : debut de la serie de video de Jeremy's It Lab video Day 1 (les équipements réseau : routeurs, switchs, pare-feu...).
+- 03/12 : Day 1 terminé, avec le lab.
