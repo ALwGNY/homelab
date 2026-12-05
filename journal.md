@@ -1,3 +1,4 @@
 - 02/12 : debut de la serie de video de Jeremy's It Lab video Day 1 (les équipements réseau : routeurs, switchs, pare-feu...).
 - 03/12 : 1er cours terminé, avec le lab sur packet tracer.
 - 04/12 : Cours terminé sur les câbles et interfaces (UTP / RJ45, fibre optique multimode et single-mode, modules SFP, câbles droits et croisés, Auto MDI-X).
+- 05/12 : Labs du cours 2 et flashcard
