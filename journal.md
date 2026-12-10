@@ -4,3 +4,4 @@
 - 05/12 : Labs du cours 2 et flashcard
 - 07/12 : cours sur le modèle TCP/IP : les couches d'un réseau et leur fonctionnement, l'encapsulation et la décapsulation, les PDU, et les interactions entre couches adjacentes et entre mêmes couches.
 - 08/12 : Cours sur CLI (command-line interface ) et les commandes de bases + le lab et fashcard
+- 10/12 : Cours, Ethernet LAN Switchinget flashcard
