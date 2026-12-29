@@ -7,3 +7,4 @@
 - 10/12 : Cours, Ethernet LAN Switchinget flashcard
 - 14/12 : Révisions et flashcard
 - 28/12 : Révisions et j'ai rattrapé les rappels des flashcards
+- 29/12 : Part 1 sur l'adressage IPv4 avec les flashcards
